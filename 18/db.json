@@ -1,0 +1,26 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "Первая запись",
+      "content": "Содержание первой записи"
+    }
+  ],
+  "comments": [
+    {
+      "id": 1,
+      "postId": 1,
+      "text": "Комментарий к первой записи"
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Переписать проект на Vue 3",
+      "description": "Quia et suscipit nauscipit recusandae consequuntur expedita et cum reprehenderit molestiae ut quas totam nostrum rerum est autem sunt rem eveniet architecto",
+      "date": "21.10.21",
+      "time": "14:31",
+      "status": "pending"
+    }
+  ]
+}
